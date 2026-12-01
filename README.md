@@ -43,7 +43,7 @@ From model optimization to pipeline design and GPU → NPU migration.
   I balance accuracy, latency, throughput, power consumption, and cost to meet real operating requirements.
 
 - 🔄 **Deployment & Migration**  
-  I plan for deployment during training, including how to move a GPU-based service onto an edge device with an NPU.
+  I plan how to take a trained model into production, including how to move a GPU-based service to an edge NPU.
 
 - 🛠️ **Sustainable Operation**  
   After the first demo, I want to be able to trace each update and maintain the system over time.
