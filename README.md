@@ -29,24 +29,24 @@ From model optimization to pipeline design and GPU → NPU migration.
 
 ## About
 
-- 🤖 As an AI engineer, my focus extends beyond the model itself to building inference systems that run reliably in production.
-- ⚙️ I care about building pipelines that take trained models into production, optimizing inference, automating deployment, and designing maintenance workflows.
-- 🚀 One of my strengths is migrating GPU-based services to NPU-based edge systems and stabilizing them after migration.
+- 🤖 I build inference systems that keep running reliably in production.
+- ⚙️ My work includes getting trained models into production, tuning inference, automating releases, and planning for maintenance.
+- 🚀 I move services from GPUs to edge devices with NPUs and keep them stable after the switch.
 - 🧩 I design systems with accuracy, speed, power consumption, cost, reproducibility, and ease of operation in mind.
 
 ## Focus
 
 - 🏗️ **System-Oriented AI Engineering**  
-  I design the whole system, taking data flow, inference architecture, deployment methods, and ease of operation into account.
+  I plan how data moves through the system, how inference runs, and how the team will deploy and operate it.
 
 - ⚡ **Performance & Efficiency**  
   I balance accuracy, latency, throughput, power consumption, and cost to meet real operating requirements.
 
 - 🔄 **Deployment & Migration**  
-  I design deployment and migration paths that carry models from training on GPUs to inference on edge devices with NPUs.
+  I plan for deployment during training, including how to move a GPU-based service onto an edge device with an NPU.
 
 - 🛠️ **Sustainable Operation**  
-  I focus on building systems and update workflows that remain traceable and maintainable beyond the initial demo.
+  After the first demo, I want to be able to trace each update and maintain the system over time.
 
 ## Languages and Tools
 
@@ -90,4 +90,4 @@ From model optimization to pipeline design and GPU → NPU migration.
 
 ---
 
-My interest extends beyond building accurate models to developing AI systems that can be deployed and maintained on real devices and in production environments.
+I want the models I build to be accurate and the systems they run on to be easy to deploy and maintain in the field.
