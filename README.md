@@ -79,7 +79,7 @@ From model optimization to pipeline design and GPU → NPU migration.
 
 ### 📝 Patent
 
-- Method and Apparatus for Surveillance of Catastrophic Livestock Disease Based on Rules — `Granted November 12, 2024`
+- Method and Apparatus for Surveillance of Catastrophic Livestock Disease Based on Rules — `Granted November 12, 2024` · [KR102730691B1](https://patents.google.com/patent/KR102730691B1/en)
 
 ## Approach
 
