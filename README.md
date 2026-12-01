@@ -1,93 +1,46 @@
-﻿<div align="center">
+<div align="center">
 
-# Hi, I'm Jinwoo Jung (정진우) 👋
+**English** · [한국어](https://github.com/wjdwlsdn1216/wjdwlsdn1216/blob/main/README.ko.md)
 
-### AI Engineer for Computer Vision, Edge AI, and Deployment Engineering
+# Jinwoo Jung
 
-**Building deployable AI systems for real-world environments**  
-From model optimization to pipeline design and GPU → NPU migration.
+**Computer Vision Engineer · Edge AI & Deployment**<br>
+Gwangju, South Korea
 
-<p>
-  <img src="https://img.shields.io/badge/Computer_Vision-111827?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Edge_AI-0F766E?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deployment_Engineering-1D4ED8?style=for-the-badge&logoColor=white" />
-</p>
-
-<p>
-  <a href="mailto:wjdwlsdn1216@gmail.com"><img src="https://img.shields.io/badge/Email-wjdwlsdn1216%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/wjdwlsdn1216"><img src="https://img.shields.io/badge/GitHub-wjdwlsdn1216-181717?style=flat-square&logo=github&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Location-Gwangju%2C%20South%20Korea-2563EB?style=flat-square&logo=googlemaps&logoColor=white" />
-</p>
+[Portfolio](https://jinwoojung.netlify.app/en/) · [Project case studies](https://jinwoojung.netlify.app/en/projects) · [Email](mailto:wjdwlsdn1216@gmail.com)
 
 </div>
 
-## Contact
+I build real-time vision systems that run on edge devices. My work spans model training, inference optimization and field deployment. I track data, model versions and configuration together so I can reproduce a problem on the same footage after an update.
 
-- 📫 Email: `wjdwlsdn1216@gmail.com`
-- 🔗 GitHub: [wjdwlsdn1216](https://github.com/wjdwlsdn1216)
-- 📍 Location: Gwangju, South Korea
+## EdgeFarm Count
 
-## About
+An overhead camera tracks pigs as they pass, counts each animal and estimates its weight. Changes in lighting and camera angle could break a track and count the same pig twice. I used detection, pose estimation and segmentation to keep tracks stable and extract the shape features needed for weight estimation.
 
-- 🤖 AI 엔지니어로서 모델 자체보다, 실제 서비스 환경에서 안정적으로 동작하는 추론 시스템을 만드는 일에 집중하고 있습니다.
-- ⚙️ 학습 결과를 운영으로 연결하기 위한 파이프라인 구축, 추론 최적화, 배포 자동화, 유지보수 흐름 설계를 중요하게 생각합니다.
-- 🚀 GPU 기반 환경에서 시작한 서비스를 NPU 중심 edge 구조로 이관하고 안정화하는 작업에 강점이 있습니다.
-- 🧩 정확도뿐 아니라 속도, 전력, 비용, 재현성, 운영 편의성까지 함께 고려해 시스템 단위로 설계합니다.
-
-## Focus
-
-- 🏗️ **System-Oriented AI Engineering**  
-  모델 단위가 아니라 데이터 흐름, 추론 구조, 배포 방식, 운영 편의성까지 포함해 시스템 관점에서 설계합니다.
-
-- ⚡ **Performance & Efficiency**  
-  정확도뿐 아니라 지연시간, 처리량, 전력, 비용까지 함께 고려해 실제 운영에 맞는 성능 균형을 맞춥니다.
-
-- 🔄 **Deployment & Migration**  
-  학습 환경에서 끝나지 않고, GPU에서 edge/NPU 환경으로 자연스럽게 이어지는 배포와 이관 구조를 중요하게 봅니다.
-
-- 🛠️ **Sustainable Operation**  
-  한 번 동작하는 데모보다, 추적 가능하고 유지보수 가능한 운영 구조와 업데이트 흐름을 만드는 데 집중합니다.
-
-## Languages and Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,docker,linux,bash,git,vscode" />
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=NeIOPk5F-to"><img src="./assets/edgefarm-count.png" width="500" alt="Watch the EdgeFarm Count demo: an overhead view of pigs with tracking IDs and pose keypoints"></a>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/INT8(QAT)-111827?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/DeepStream-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/GStreamer-FF3131?style=flat-square&logo=gstreamer&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/RK3588-0F172A?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/DeepX_M1-1D4ED8?style=flat-square&logoColor=white" />
-</p>
+| Field result | What it measures |
+| --- | --- |
+| **99.8%** counting accuracy | Counting individual animals under field operating conditions |
+| **≈3%** weight estimation error | Estimating pig weight from a single 2D camera |
+| **1.5×** the original frame rate | TensorRT inference with INT8 quantization-aware training, while maintaining accuracy |
 
-## Recognition and Research
+[Read the case study](https://jinwoojung.netlify.app/en/projects#case-2) · [Watch the demo](https://www.youtube.com/watch?v=NeIOPk5F-to)
 
-### 🏆 Award
+## Deployment and operations
 
-- 2020.12 전주정보문화산업진흥원 인공지능을 활용한 비즈니스 창작 해커톤 `우수상`
+- **GPU-to-NPU migration.** I moved a Jetson/DeepStream service to RK3588 and DEEPX M1 hardware. GStreamer queues and adaptive frame rates kept slow stages from building up a backlog, preserving real-time counting and tracking while lowering cost and power requirements. [Migration case study](https://jinwoojung.netlify.app/en/projects#case-1)
+- **Field data to model updates.** I connected automatic data collection and labeling to retraining. Once enough samples accumulated for a camera’s field of view, training started and the resulting model was deployed through Google Cloud Storage. [Training and deployment case study](https://jinwoojung.netlify.app/en/projects#case-3)
 
-### 📚 Publications
+**Models and inference** · Python, C++, PyTorch, ONNX, TensorRT, INT8 QAT<br>
+**Edge runtime** · DeepStream, GStreamer, Jetson, RK3588, DEEPX M1<br>
+**Development tools** · Linux, Docker, Bash, Git, VS Code
 
-- 2023.12 [Identification of Pre-Emptive Biosecurity Zone Areas for Highly Pathogenic Avian Influenza Based on Machine Learning-Driven Risk Analysis](https://www.mdpi.com/2076-2615/13/23/3728)
-- 2023.10 [영상기반 축산동물 관리를 위한 회전형 동물검출 신경망 연구](https://journal.kics.or.kr/digital-library/56122)
+## Research and recognition
 
-### 📝 Patent
-
-- 2023.12 규칙을 기반으로 재난형 가축질병을 예찰하는 장치 및 방법 `출원`
-
-## Approach
-
-- 실험용 코드보다 운영 가능한 구조를 우선합니다.
-- 하드웨어가 바뀌어도 추적 가능하고 재현 가능한 배포 흐름을 지향합니다.
-- 모델 성능과 시스템 성능을 따로 보지 않고 함께 다룹니다.
-- AI 기능 자체보다, 그것이 현장에서 안정적으로 동작하는 방식까지 포함해 설계합니다.
-
----
-
-정확한 모델을 만드는 것에서 끝나지 않고, 실제 장비와 서비스 환경에서 배포 가능하고 유지보수 가능한 AI 시스템을 만드는 데 관심이 있습니다.
+- **Patent · 2024** — [Method and Apparatus for Surveillance of Catastrophic Livestock Disease Based on Rules](https://patents.google.com/patent/KR102730691B1/en). Korean patent KR102730691B1, filed June 2023 and granted November 2024.
+- **Paper · December 2023** — [Identification of Pre-Emptive Biosecurity Zone Areas for Highly Pathogenic Avian Influenza Based on Machine Learning-Driven Risk Analysis](https://www.mdpi.com/2076-2615/13/23/3728), *Animals*.
+- **Paper · October 2023** — [A Study on Rotated Animal Detection Neural Network for Image-Based Livestock Management](https://engjournal.kics.or.kr/digital-library/56122), *J-KICS*.
+- **Award · December 2020** — Excellence Award, AI Business Creation Hackathon, Jeonju IT & Culture Industry Promotion Agency.
