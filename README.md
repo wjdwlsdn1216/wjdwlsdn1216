@@ -1,5 +1,7 @@
 ﻿<div align="center">
 
+<a href="https://github.com/wjdwlsdn1216/wjdwlsdn1216/blob/main/README.en.md">English</a>
+
 # Hi, I'm Jinwoo Jung (정진우) 👋
 
 ### AI Engineer for Computer Vision, Edge AI, and Deployment Engineering
