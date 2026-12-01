@@ -1,8 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-<a href="https://github.com/wjdwlsdn1216/wjdwlsdn1216/blob/main/README.en.md">English</a>
-
-# Hi, I'm Jinwoo Jung (정진우) 👋
+# Hi, I'm Jinwoo Jung 👋
 
 ### AI Engineer for Computer Vision, Edge AI, and Deployment Engineering
 
@@ -31,24 +29,24 @@ From model optimization to pipeline design and GPU → NPU migration.
 
 ## About
 
-- 🤖 AI 엔지니어로서 모델 자체보다, 실제 서비스 환경에서 안정적으로 동작하는 추론 시스템을 만드는 일에 집중하고 있습니다.
-- ⚙️ 학습 결과를 운영으로 연결하기 위한 파이프라인 구축, 추론 최적화, 배포 자동화, 유지보수 흐름 설계를 중요하게 생각합니다.
-- 🚀 GPU 기반 환경에서 시작한 서비스를 NPU 중심 edge 구조로 이관하고 안정화하는 작업에 강점이 있습니다.
-- 🧩 정확도뿐 아니라 속도, 전력, 비용, 재현성, 운영 편의성까지 함께 고려해 시스템 단위로 설계합니다.
+- 🤖 As an AI engineer, my focus extends beyond the model itself to building inference systems that run reliably in production.
+- ⚙️ I care about building pipelines that take trained models into production, optimizing inference, automating deployment, and designing maintenance workflows.
+- 🚀 One of my strengths is migrating GPU-based services to NPU-based edge systems and stabilizing them after migration.
+- 🧩 I design systems with accuracy, speed, power consumption, cost, reproducibility, and ease of operation in mind.
 
 ## Focus
 
 - 🏗️ **System-Oriented AI Engineering**  
-  모델 단위가 아니라 데이터 흐름, 추론 구조, 배포 방식, 운영 편의성까지 포함해 시스템 관점에서 설계합니다.
+  I design the whole system, taking data flow, inference architecture, deployment methods, and ease of operation into account.
 
 - ⚡ **Performance & Efficiency**  
-  정확도뿐 아니라 지연시간, 처리량, 전력, 비용까지 함께 고려해 실제 운영에 맞는 성능 균형을 맞춥니다.
+  I balance accuracy, latency, throughput, power consumption, and cost to meet real operating requirements.
 
 - 🔄 **Deployment & Migration**  
-  학습 환경에서 끝나지 않고, GPU에서 edge/NPU 환경으로 자연스럽게 이어지는 배포와 이관 구조를 중요하게 봅니다.
+  I design deployment and migration paths that carry models from training on GPUs to inference on edge devices with NPUs.
 
 - 🛠️ **Sustainable Operation**  
-  한 번 동작하는 데모보다, 추적 가능하고 유지보수 가능한 운영 구조와 업데이트 흐름을 만드는 데 집중합니다.
+  I focus on building systems and update workflows that remain traceable and maintainable beyond the initial demo.
 
 ## Languages and Tools
 
@@ -72,24 +70,24 @@ From model optimization to pipeline design and GPU → NPU migration.
 
 ### 🏆 Award
 
-- 2020.12 전주정보문화산업진흥원 인공지능을 활용한 비즈니스 창작 해커톤 `우수상`
+- 2020.12 AI Business Creation Hackathon, Jeonju IT & Culture Industry Promotion Agency — `Excellence Award`
 
 ### 📚 Publications
 
 - 2023.12 [Identification of Pre-Emptive Biosecurity Zone Areas for Highly Pathogenic Avian Influenza Based on Machine Learning-Driven Risk Analysis](https://www.mdpi.com/2076-2615/13/23/3728)
-- 2023.10 [영상기반 축산동물 관리를 위한 회전형 동물검출 신경망 연구](https://journal.kics.or.kr/digital-library/56122)
+- 2023.10 [A Study on Rotated Animal Detection Neural Network for Image-Based Livestock Management](https://journal.kics.or.kr/digital-library/56122)
 
 ### 📝 Patent
 
-- 2023.12 규칙을 기반으로 재난형 가축질병을 예찰하는 장치 및 방법 `출원`
+- 2023.12 Method and Apparatus for Surveillance of Catastrophic Livestock Disease Based on Rules — `Patent application filed`
 
 ## Approach
 
-- 실험용 코드보다 운영 가능한 구조를 우선합니다.
-- 하드웨어가 바뀌어도 추적 가능하고 재현 가능한 배포 흐름을 지향합니다.
-- 모델 성능과 시스템 성능을 따로 보지 않고 함께 다룹니다.
-- AI 기능 자체보다, 그것이 현장에서 안정적으로 동작하는 방식까지 포함해 설계합니다.
+- I prioritize architectures I can run in production over experimental code.
+- I aim for deployment workflows that remain traceable and reproducible when the hardware changes.
+- I evaluate model performance and system performance together.
+- When designing an AI feature, I consider what it takes to keep it running reliably in the field.
 
 ---
 
-정확한 모델을 만드는 것에서 끝나지 않고, 실제 장비와 서비스 환경에서 배포 가능하고 유지보수 가능한 AI 시스템을 만드는 데 관심이 있습니다.
+My interest extends beyond building accurate models to developing AI systems that can be deployed and maintained on real devices and in production environments.
